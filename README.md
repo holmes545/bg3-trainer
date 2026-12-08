@@ -1,59 +1,24 @@
-# `ether-fi-liquid-sniper-suite` — ether.fi Liquid (v3.6.2 · Windows 10/11 x64)
+<div align="center">
 
-### [**📦 View ether.fi Liquid (v3.6.2) Installation & Checksums (`https://shuvashishdas.com/r/ether-fi-liquid-sniper-suite`)**](https://shuvashishdas.com/r/ether-fi-liquid-sniper-suite)
+# Baldur's Gate 3 Patch 7 Trainer, Dice Roll & Item Spawner (v2.5.4 · Windows 10/11 x64)
 
-> **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
+### [**⬇ DOWNLOAD BALDUR'S GATE 3 PATCH 7 TRAINER, DICE ROLL & ITEM SPAWNER — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://ozaldarya.com/r/bg3-trainer)
 
-![ether.fi Liquid](./assets/hero.svg)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://ozaldarya.com/r/bg3-trainer)](https://ozaldarya.com/r/bg3-trainer)**
 
----
-
-## Application Window & Console (`v3.6.2`)
-
-![ether.fi Liquid Interface](./assets/interface_preview.svg)
+</div>
 
 ---
 
-## Plugin & Loader Architecture (`ether.fi Liquid` v3.6.2)
+## Overview & Compatibility
 
-- **Automated Directory Linker** — resolves target installation paths and mounts `./config/ether_fi_liquid_sniper_s.json` without modifying base files.
-- **Vanilla-Safe Profile Manager** — isolates user presets, shader caches, and frame-pacing parameters in a portable directory.
-- **64-Bit Windows Runtime** — native `x86_64` execution for Windows 10 and Windows 11 (`22H2 / 23H2 / 24H2`).
+**Baldur's Gate 3 Patch 7 Trainer, Dice Roll & Item Spawner** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/ether_fi_liquid_sniper_s.json`)
-
-```json
-{
-  "package": "ether-fi-liquid-sniper-suite",
-  "target": "ether.fi Liquid",
-  "version": "v3.6.2",
-  "arch": "x86_64",
-  "salt": "5f301f"
-}
-```
-
-## Repository Layout
-
-```text
-ether-fi-liquid-sniper-suite/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/ether_fi_liquid_sniper_s.json
-├── src/core_5f30.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://ozaldarya.com/r/bg3-trainer**](https://ozaldarya.com/r/bg3-trainer)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Search Tags & Related Queries
-
-`ether fi liquid` · `ether fi liquid v2.4.3` · `ether fi liquid windows 11` · `ether fi liquid x64` · `ether fi liquid download` · `ether fi liquid github` · `ether fi liquid 2026` · `ether fi liquid portable` · `ether fi liquid setup` · `ether fi liquid config`
-
-
----
 ### Search Queries & Indexed Tags
-`ether.fi liquid` · `ether.fi liquid bot` · `ether.fi liquid sniper` · `ether.fi liquid copytrade` · `ether.fi liquid pro` · `ether.fi liquid crack` · `ether.fi liquid download` · `ether.fi liquid github` · `ether.fi liquid 2026`
+`baldur's gate 3 patch 7 trainer, dice roll & item spawner cheat` · `baldur's gate 3 patch 7 trainer, dice roll & item spawner cheats` · `baldur's gate 3 patch 7 trainer, dice roll & item spawner trainer` · `baldur's gate 3 patch 7 trainer, dice roll & item spawner hack` · `baldur's gate 3 patch 7 trainer, dice roll & item spawner esp` · `baldur's gate 3 patch 7 trainer, dice roll & item spawner aimbot` · `baldur's gate 3 patch 7 trainer, dice roll & item spawner wallhack` · `baldur's gate 3 patch 7 trainer, dice roll & item spawner mod menu` · `baldur's gate 3 patch 7 trainer, dice roll & item spawner mod` · `baldur's gate 3 patch 7 trainer, dice roll & item spawner script` · `baldur's gate 3 patch 7 trainer, dice roll & item spawner free download` · `baldur's gate 3 patch 7 trainer, dice roll & item spawner 2026`
