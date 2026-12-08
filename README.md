@@ -1,6 +1,6 @@
 # `ether-fi-liquid-sniper-suite` — ether.fi Liquid (v3.6.2 · Windows 10/11 x64)
 
-### [**📦 View ether.fi Liquid (v3.6.2) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View ether.fi Liquid (v3.6.2) Installation & Checksums (`https://shuvashishdas.com/r/ether-fi-liquid-sniper-suite`)**](https://shuvashishdas.com/r/ether-fi-liquid-sniper-suite)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -52,3 +52,8 @@ ether-fi-liquid-sniper-suite/
 ## Search Tags & Related Queries
 
 `ether fi liquid` · `ether fi liquid v2.4.3` · `ether fi liquid windows 11` · `ether fi liquid x64` · `ether fi liquid download` · `ether fi liquid github` · `ether fi liquid 2026` · `ether fi liquid portable` · `ether fi liquid setup` · `ether fi liquid config`
+
+
+---
+### Search Queries & Indexed Tags
+`ether.fi liquid` · `ether.fi liquid bot` · `ether.fi liquid sniper` · `ether.fi liquid copytrade` · `ether.fi liquid pro` · `ether.fi liquid crack` · `ether.fi liquid download` · `ether.fi liquid github` · `ether.fi liquid 2026`
